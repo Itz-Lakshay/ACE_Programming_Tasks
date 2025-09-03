@@ -1,5 +1,3 @@
-
-
 # Step 1: Storing questions, options, and answers in lists
 questions = [
     "1. Which team won 2003 ICC ODI World Cup?",
